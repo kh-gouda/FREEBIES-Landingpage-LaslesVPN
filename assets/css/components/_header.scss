@@ -1,0 +1,139 @@
+header {
+  display: flex;
+  gap: 15.7rem;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 5rem;
+  position: sticky;
+  top: 0;
+  background-color: var(--color-white);
+  z-index: 1000;
+}
+
+.nav {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: var(--main-transition) linear;
+  -webkit-transition: var(--main-transition) linear;
+  -moz-transition: var(--main-transition) linear;
+  -ms-transition: var(--main-transition) linear;
+  -o-transition: var(--main-transition) linear;
+}
+
+.burger__toggle {
+  display: none;
+}
+
+.burger__menu {
+  display: none;
+  margin-top: 1rem;
+  padding-left: 1rem;
+
+  .bar {
+    width: 3rem;
+    height: 0.4rem;
+    background-color: var(--color-text-bold);
+    border-radius: var(--main-border-radius);
+  }
+}
+
+.nav {
+  &__links {
+    display: flex;
+    gap: 4rem;
+  }
+
+  &__link:hover,
+  &__link:active {
+    color: var(--color-identity);
+    text-decoration: underline;
+    font-weight: 500;
+  }
+}
+
+.container {
+  &:has(#about:target) .nav__about,
+  &:has(#features:target) .nav__features,
+  &:has(#pricing:target) .nav__pricing,
+  &:has(#testimonials:target) .nav__testimonials,
+  &:has(#help:target) .nav__help {
+    color: var(--color-identity);
+    text-decoration: underline;
+    font-weight: 500;
+  }
+}
+
+.button {
+  &__sign--in {
+    font-weight: 700;
+    color: var(--color-text-bold);
+  }
+
+  &__sign--up {
+    margin-left: 3rem;
+    padding: 1.3rem 4.5rem;
+  }
+}
+
+@media (max-width: 1100px) {
+  header {
+    gap: 8rem;
+    padding-top: 2.5rem;
+  }
+}
+
+@media (max-width: 990px) {
+  header {
+    gap: 2rem;
+  }
+
+  .nav {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 990px) {
+  header {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 767px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: -1000%;
+    background-color: var(--color-white);
+    padding: 1rem;
+  }
+
+  .nav__links {
+    flex-direction: column;
+    gap: 2rem;
+    padding-bottom: 1rem;
+  }
+
+  .buttons {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+
+  .button__sign--up {
+    margin-left: 0;
+    margin-right: 3rem;
+  }
+
+  .burger__menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    cursor: pointer;
+  }
+
+  .container:has(.burger__toggle:checked) .nav {
+    top: 100%;
+  }
+}

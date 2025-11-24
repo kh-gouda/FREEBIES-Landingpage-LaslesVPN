@@ -1,0 +1,14 @@
+:root {
+  --color-identity: #f53838;
+  --color-identity-light: #ffecec;
+  --color-bg-grey: #dde0e4;
+  --color-bg-grey-light: #f8f8f8;
+  --color-white: #fff;
+  --color-text-bold: #0b132a;
+  --color-text-light: #4f5665;
+  --main-border: 2px solid var(--color-identity);
+  --border-grey: 2px solid var(--color-bg-grey);
+  --main-border-radius: 10px;
+  --main-transition: 0.3s;
+  --main-padding: 1.5rem;
+}

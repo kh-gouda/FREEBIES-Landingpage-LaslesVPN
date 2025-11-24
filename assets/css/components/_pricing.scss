@@ -1,0 +1,71 @@
+.pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &__description {
+    width: 55.5rem;
+    max-width: 100%;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 6rem;
+  }
+
+  &__plans {
+    width: 100%;
+    display: flex;
+    gap: 5rem;
+    flex-wrap: wrap;
+  }
+
+  &__plan {
+    flex: 1;
+    min-width: 30rem;
+    padding: 8rem 0 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    border: var(--border-grey);
+    border-radius: var(--main-border-radius);
+    -webkit-border-radius: var(--main-border-radius);
+    -moz-border-radius: var(--main-border-radius);
+    -ms-border-radius: var(--main-border-radius);
+    -o-border-radius: var(--main-border-radius);
+    transition: var(--main-transition);
+    -webkit-transition: var(--main-transition);
+    -moz-transition: var(--main-transition);
+    -ms-transition: var(--main-transition);
+    -o-transition: var(--main-transition);
+
+    &:hover,
+    &--premium {
+      border: var(--main-border);
+      & .pricing__button {
+        background-color: var(--color-identity);
+        color: var(--color-white);
+      }
+    }
+  }
+
+  &__feature {
+    padding-bottom: 1rem;
+    display: flex;
+    gap: 2rem;
+  }
+
+  &__cost {
+    margin-top: auto;
+    text-align: center;
+  }
+
+  &__price {
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+
+    & span:first-child {
+      font-weight: 500;
+      color: var(--color-text-bold);
+    }
+  }
+}

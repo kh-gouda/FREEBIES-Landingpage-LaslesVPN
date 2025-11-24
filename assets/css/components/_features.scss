@@ -1,0 +1,36 @@
+.features {
+  display: flex;
+  gap: 17rem;
+  align-items: center;
+
+  &__image,
+  &__text {
+    flex: 1;
+  }
+
+  & h2 {
+    max-width: 38.3rem;
+  }
+
+  &__description {
+    margin: 2rem 0;
+    max-width: 43rem;
+  }
+
+  &__list--item {
+    padding-bottom: 1.5rem;
+    display: flex;
+    gap: 1rem;
+  }
+
+  @media (max-width: 1000px) {
+    & {
+      flex-direction: column;
+      gap: 8.5rem;
+    }
+    & h2,
+    &__description {
+      text-align: center;
+    }
+  }
+}

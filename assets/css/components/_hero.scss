@@ -1,0 +1,21 @@
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+
+  &__text,
+  &__image {
+    flex: 1;
+  }
+
+  &__description {
+    margin: 2rem 0 5rem;
+  }
+
+  @media (max-width: 1100px) {
+    & {
+      flex-direction: column-reverse;
+      text-align: center;
+    }
+  }
+}

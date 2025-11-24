@@ -1,0 +1,75 @@
+.footer {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  padding-top: 20rem;
+
+  &::after {
+    content: "";
+    display: block;
+    width: 100vw;
+    height: 100%;
+    background-color: var(--color-bg-grey-light);
+    position: absolute;
+    top: 0;
+    z-index: -1;
+  }
+
+  &__left,
+  &__right {
+    flex: 1;
+  }
+
+  &__description {
+    max-width: 34rem;
+    margin: 2rem 0 3rem;
+  }
+
+  & span {
+    font-weight: 500;
+  }
+
+  &__social {
+    display: flex;
+
+    &--icon {
+      cursor: pointer;
+    }
+  }
+
+  &__right {
+    display: flex;
+    justify-content: space-between;
+  }
+  &__links--list {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 900px) {
+    & {
+      flex-direction: column;
+      align-items: center;
+      gap: 5rem;
+      text-align: center;
+    }
+
+    & .logo,
+    &__social {
+      justify-content: center;
+    }
+
+    &__right {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 400px) {
+    &__right {
+      flex-direction: column;
+      gap: 3rem;
+    }
+  }
+}
